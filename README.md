@@ -116,7 +116,6 @@ IT-Service-Desk-Ticket-Management/
 ├── Dataset/
 ├── SQL/
 ├── PowerBI/
-├── Documentation/
 └── Screenshots/
 ```
 
